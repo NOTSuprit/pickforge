@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/pickforge.db
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+.env
+*.log
+frontend/public/assets/**/*.png
+data/artifacts/*.npz
+data/artifacts/*.joblib

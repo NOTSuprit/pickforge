@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=2.0
+pyarrow>=17
+scikit-learn>=1.6
+scipy>=1.14
+joblib>=1.4

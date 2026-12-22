@@ -1,0 +1,55 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: pickforge
+      POSTGRES_USER: pickforge
+      POSTGRES_PASSWORD: pickforge
+    ports:
+      # Host port 5433 avoids clashing with a local PostgreSQL on 5432.
+      - "5433:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pickforge -d pickforge"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      # Host port 6380 avoids clashing with a local Redis on 6379.
+      - "6380:6379"
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://pickforge:pickforge@postgres:5432/pickforge
+      REDIS_URL: redis://redis:6379/0
+      ARTIFACT_DIR: /app/data/artifacts
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      # Optional: BRAWL_STARS_API_TOKEN: ""
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgres-data:

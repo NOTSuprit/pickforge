@@ -1,0 +1,1 @@
+"""PickForge FastAPI application."""

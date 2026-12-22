@@ -1,0 +1,530 @@
+[
+  {
+    "path": "public/assets/brawlers/8-bit.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000027.png"
+  },
+  {
+    "path": "public/assets/brawlers/alli.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000095.png"
+  },
+  {
+    "path": "public/assets/brawlers/amber.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000040.png"
+  },
+  {
+    "path": "public/assets/brawlers/angelo.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000079.png"
+  },
+  {
+    "path": "public/assets/brawlers/ash.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000051.png"
+  },
+  {
+    "path": "public/assets/brawlers/barley.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000006.png"
+  },
+  {
+    "path": "public/assets/brawlers/bea.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000029.png"
+  },
+  {
+    "path": "public/assets/brawlers/belle.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000046.png"
+  },
+  {
+    "path": "public/assets/brawlers/berry.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000082.png"
+  },
+  {
+    "path": "public/assets/brawlers/bibi.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000026.png"
+  },
+  {
+    "path": "public/assets/brawlers/bo.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000014.png"
+  },
+  {
+    "path": "public/assets/brawlers/bolt.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000106.png"
+  },
+  {
+    "path": "public/assets/brawlers/bonnie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000058.png"
+  },
+  {
+    "path": "public/assets/brawlers/brock.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000003.png"
+  },
+  {
+    "path": "public/assets/brawlers/bull.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000002.png"
+  },
+  {
+    "path": "public/assets/brawlers/buster.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000062.png"
+  },
+  {
+    "path": "public/assets/brawlers/buzz.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000049.png"
+  },
+  {
+    "path": "public/assets/brawlers/byron.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000042.png"
+  },
+  {
+    "path": "public/assets/brawlers/carl.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000025.png"
+  },
+  {
+    "path": "public/assets/brawlers/charlie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000074.png"
+  },
+  {
+    "path": "public/assets/brawlers/chester.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000063.png"
+  },
+  {
+    "path": "public/assets/brawlers/chuck.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000073.png"
+  },
+  {
+    "path": "public/assets/brawlers/clancy.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000083.png"
+  },
+  {
+    "path": "public/assets/brawlers/colette.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000039.png"
+  },
+  {
+    "path": "public/assets/brawlers/colt.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000001.png"
+  },
+  {
+    "path": "public/assets/brawlers/cordelius.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000070.png"
+  },
+  {
+    "path": "public/assets/brawlers/cosmo.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000109.png"
+  },
+  {
+    "path": "public/assets/brawlers/crow.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000012.png"
+  },
+  {
+    "path": "public/assets/brawlers/damian.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000104.png"
+  },
+  {
+    "path": "public/assets/brawlers/darryl.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000018.png"
+  },
+  {
+    "path": "public/assets/brawlers/doug.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000071.png"
+  },
+  {
+    "path": "public/assets/brawlers/draco.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000080.png"
+  },
+  {
+    "path": "public/assets/brawlers/dynamike.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000009.png"
+  },
+  {
+    "path": "public/assets/brawlers/edgar.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000043.png"
+  },
+  {
+    "path": "public/assets/brawlers/el-primo.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000010.png"
+  },
+  {
+    "path": "public/assets/brawlers/emz.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000030.png"
+  },
+  {
+    "path": "public/assets/brawlers/eve.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000056.png"
+  },
+  {
+    "path": "public/assets/brawlers/fang.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000054.png"
+  },
+  {
+    "path": "public/assets/brawlers/finx.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000092.png"
+  },
+  {
+    "path": "public/assets/brawlers/frank.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000020.png"
+  },
+  {
+    "path": "public/assets/brawlers/gale.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000035.png"
+  },
+  {
+    "path": "public/assets/brawlers/gene.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000021.png"
+  },
+  {
+    "path": "public/assets/brawlers/gigi.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000100.png"
+  },
+  {
+    "path": "public/assets/brawlers/glowy.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000101.png"
+  },
+  {
+    "path": "public/assets/brawlers/gray.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000064.png"
+  },
+  {
+    "path": "public/assets/brawlers/griff.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000050.png"
+  },
+  {
+    "path": "public/assets/brawlers/grom.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000048.png"
+  },
+  {
+    "path": "public/assets/brawlers/gus.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000061.png"
+  },
+  {
+    "path": "public/assets/brawlers/hank.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000069.png"
+  },
+  {
+    "path": "public/assets/brawlers/jacky.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000034.png"
+  },
+  {
+    "path": "public/assets/brawlers/jae-yong.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000093.png"
+  },
+  {
+    "path": "public/assets/brawlers/janet.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000057.png"
+  },
+  {
+    "path": "public/assets/brawlers/jessie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000007.png"
+  },
+  {
+    "path": "public/assets/brawlers/juju.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000087.png"
+  },
+  {
+    "path": "public/assets/brawlers/kaze.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000094.png"
+  },
+  {
+    "path": "public/assets/brawlers/kenji.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000085.png"
+  },
+  {
+    "path": "public/assets/brawlers/kit.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000076.png"
+  },
+  {
+    "path": "public/assets/brawlers/larry-lawrie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000077.png"
+  },
+  {
+    "path": "public/assets/brawlers/leon.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000023.png"
+  },
+  {
+    "path": "public/assets/brawlers/lily.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000081.png"
+  },
+  {
+    "path": "public/assets/brawlers/lola.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000053.png"
+  },
+  {
+    "path": "public/assets/brawlers/lou.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000041.png"
+  },
+  {
+    "path": "public/assets/brawlers/lumi.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000091.png"
+  },
+  {
+    "path": "public/assets/brawlers/maisie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000068.png"
+  },
+  {
+    "path": "public/assets/brawlers/mandy.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000065.png"
+  },
+  {
+    "path": "public/assets/brawlers/max.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000032.png"
+  },
+  {
+    "path": "public/assets/brawlers/meeple.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000089.png"
+  },
+  {
+    "path": "public/assets/brawlers/meg.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000052.png"
+  },
+  {
+    "path": "public/assets/brawlers/melodie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000078.png"
+  },
+  {
+    "path": "public/assets/brawlers/mico.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000075.png"
+  },
+  {
+    "path": "public/assets/brawlers/mina.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000097.png"
+  },
+  {
+    "path": "public/assets/brawlers/moe.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000084.png"
+  },
+  {
+    "path": "public/assets/brawlers/mortis.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000011.png"
+  },
+  {
+    "path": "public/assets/brawlers/mr-p.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000031.png"
+  },
+  {
+    "path": "public/assets/brawlers/najia.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000103.png"
+  },
+  {
+    "path": "public/assets/brawlers/nani.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000036.png"
+  },
+  {
+    "path": "public/assets/brawlers/nita.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000008.png"
+  },
+  {
+    "path": "public/assets/brawlers/nori.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000107.png"
+  },
+  {
+    "path": "public/assets/brawlers/ollie.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000090.png"
+  },
+  {
+    "path": "public/assets/brawlers/otis.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000059.png"
+  },
+  {
+    "path": "public/assets/brawlers/pam.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000016.png"
+  },
+  {
+    "path": "public/assets/brawlers/pearl.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000072.png"
+  },
+  {
+    "path": "public/assets/brawlers/penny.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000019.png"
+  },
+  {
+    "path": "public/assets/brawlers/pierce.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000099.png"
+  },
+  {
+    "path": "public/assets/brawlers/piper.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000015.png"
+  },
+  {
+    "path": "public/assets/brawlers/poco.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000013.png"
+  },
+  {
+    "path": "public/assets/brawlers/r-t.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000066.png"
+  },
+  {
+    "path": "public/assets/brawlers/rico.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000004.png"
+  },
+  {
+    "path": "public/assets/brawlers/rosa.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000024.png"
+  },
+  {
+    "path": "public/assets/brawlers/ruffs.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000044.png"
+  },
+  {
+    "path": "public/assets/brawlers/sam.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000060.png"
+  },
+  {
+    "path": "public/assets/brawlers/sandy.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000028.png"
+  },
+  {
+    "path": "public/assets/brawlers/shade.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000086.png"
+  },
+  {
+    "path": "public/assets/brawlers/shelly.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000000.png"
+  },
+  {
+    "path": "public/assets/brawlers/sirius.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000102.png"
+  },
+  {
+    "path": "public/assets/brawlers/spike.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000005.png"
+  },
+  {
+    "path": "public/assets/brawlers/sprout.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000037.png"
+  },
+  {
+    "path": "public/assets/brawlers/squeak.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000047.png"
+  },
+  {
+    "path": "public/assets/brawlers/starr-nova.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000105.png"
+  },
+  {
+    "path": "public/assets/brawlers/stu.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000045.png"
+  },
+  {
+    "path": "public/assets/brawlers/surge.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000038.png"
+  },
+  {
+    "path": "public/assets/brawlers/tara.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000017.png"
+  },
+  {
+    "path": "public/assets/brawlers/tick.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000022.png"
+  },
+  {
+    "path": "public/assets/brawlers/trunk.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000096.png"
+  },
+  {
+    "path": "public/assets/brawlers/vince.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000110.png"
+  },
+  {
+    "path": "public/assets/brawlers/wendy.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000108.png"
+  },
+  {
+    "path": "public/assets/brawlers/willow.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000067.png"
+  },
+  {
+    "path": "public/assets/brawlers/ziggy.png",
+    "url": "https://cdn.brawlify.com/brawlers/borderless/16000098.png"
+  },
+  {
+    "path": "public/assets/maps/belle-s-rock.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001317.png"
+  },
+  {
+    "path": "public/assets/maps/bridge-too-far.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000072.png"
+  },
+  {
+    "path": "public/assets/maps/center-stage.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000132.png"
+  },
+  {
+    "path": "public/assets/maps/double-swoosh.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001320.png"
+  },
+  {
+    "path": "public/assets/maps/dry-season.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000083.png"
+  },
+  {
+    "path": "public/assets/maps/dueling-beetles.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000306.png"
+  },
+  {
+    "path": "public/assets/maps/flaring-phoenix.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000440.png"
+  },
+  {
+    "path": "public/assets/maps/gem-fort.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000010.png"
+  },
+  {
+    "path": "public/assets/maps/hard-rock-mine.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001319.png"
+  },
+  {
+    "path": "public/assets/maps/hideout.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000022.png"
+  },
+  {
+    "path": "public/assets/maps/hot-potato.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000053.png"
+  },
+  {
+    "path": "public/assets/maps/kaboom-canyon.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000018.png"
+  },
+  {
+    "path": "public/assets/maps/layer-cake.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000082.png"
+  },
+  {
+    "path": "public/assets/maps/new-horizons.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000703.png"
+  },
+  {
+    "path": "public/assets/maps/open-business.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000292.png"
+  },
+  {
+    "path": "public/assets/maps/out-in-the-open.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001318.png"
+  },
+  {
+    "path": "public/assets/maps/parallel-plays.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000293.png"
+  },
+  {
+    "path": "public/assets/maps/pinball-dreams.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000118.png"
+  },
+  {
+    "path": "public/assets/maps/ring-of-fire.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000300.png"
+  },
+  {
+    "path": "public/assets/maps/safe-zone.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000019.png"
+  },
+  {
+    "path": "public/assets/maps/shooting-star.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15000005.png"
+  },
+  {
+    "path": "public/assets/maps/sneaky-fields.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001311.png"
+  },
+  {
+    "path": "public/assets/maps/triple-dribble.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001312.png"
+  },
+  {
+    "path": "public/assets/maps/undermine.png",
+    "url": "https://cdn.brawlify.com/maps/regular/15001321.png"
+  }
+]
